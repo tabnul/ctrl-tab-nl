@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kubernetes and Platform Engineering — Thijs van Nuland</title>
+  <link rel="icon" href="../favicon.ico" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">CTRL-TAB</a>
+      <nav>
+        <a href="../index.html"             data-nav>Home</a>
+        <a href="../about/who-am-i.html"    data-nav>Who am I</a>
+        <a href="../services/overview.html" data-nav>Expertise</a>
+        <a href="../curriculum-vitae.html"  data-nav>Curriculum Vitae</a>
+        <a href="../about/my-approach.html" data-nav>My Approach</a>
+      </nav>
+      <a href="https://www.linkedin.com/in/thijs-van-nuland/" class="btn btn-primary nav-cta" target="_blank" rel="noopener">Contact me</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav-mobile">
+      <a href="../index.html"             data-nav>Home</a>
+      <a href="../about/who-am-i.html"    data-nav>Who am I</a>
+      <a href="../services/overview.html" data-nav>Expertise</a>
+      <a href="../curriculum-vitae.html"  data-nav>Curriculum Vitae</a>
+      <a href="../about/my-approach.html" data-nav>My Approach</a>
+      <a href="https://www.linkedin.com/in/thijs-van-nuland/" class="btn btn-primary" target="_blank" rel="noopener">Contact me</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <h1>Kubernetes and Platform Engineering</h1>
+    </div>
+
+    <div class="service-sidebar">
+      <div class="prose">
+      <h3>Kubernetes and the Public Cloud Promise</h3>
+      <p>Kubernetes has become the de facto standard for container orchestration and, in my view, is the first platform to truly deliver on the public cloud promises of scalability and flexibility. Unlike serverless platforms such as AWS Lambda or Azure Functions, Kubernetes achieves this in a largely vendor-agnostic manner — which can be a decisive factor when selecting a development and hosting platform.</p>
+      <p>When designed and operated correctly, Kubernetes enables development teams to deliver value autonomously while keeping compliance with organizational standards in check.</p>
+
+      <h3>Kubernetes Considerations</h3>
+      <p>Flexibility always comes at a cost. Kubernetes' primary challenge lies in its inherent complexity. Implementing and operating Kubernetes securely, reliably, and in line with best practices requires significant expertise and continuous effort.</p>
+      <p>Platform engineering plays a central role in addressing this complexity. The goal is to abstract unnecessary complexity from development teams while providing curated services that improve the developer experience, such as an Internal Developer Platform (IDP). Self-service delivery is essential: dependencies should not become blockers.</p>
+
+      <h3>My Experience as a Kubernetes Engineer and Architect</h3>
+      <p>I have worked both in teams responsible for delivering Kubernetes as a platform service (Namespace-as-a-Service, Cluster-as-a-Service) and in development teams consuming Kubernetes from other platform teams. This dual perspective allows me to understand the challenges and priorities on both sides.</p>
+      <p>I am certified in Kubernetes technologies, holding the Certified Kubernetes Administrator (CKA), Certified Kubernetes Application Developer (CKAD), and Certified Kubernetes Security Specialist (CKS) credentials.</p>
+
+      <h3>What I Can Do for You</h3>
+      <ul>
+        <li>Kubernetes platform architecture, implementation, and engineering</li>
+        <li>Delivery of platform capabilities such as Istio Service Mesh and the Cilium CNI</li>
+        <li>Implementation of Kubernetes-native distributed storage (e.g. SUSE Longhorn)</li>
+        <li>Improve Kubernetes adoption, including organizational and application readiness assessments</li>
+        <li>Implementation of Kubernetes guardrails and security best practices</li>
+        <li>Troubleshooting Kubernetes platforms and workload-related issues</li>
+        <li>Deployment and operation of Kubernetes observability solutions</li>
+      </ul>
+
+      </div>
+      <aside>
+        <div class="services-nav-card">
+          <h4>Services</h4>
+          <a href="overview.html">Overview</a>
+          <a href="development-and-operations.html">DevOps</a>
+          <a href="kubernetes-platform-engineering.html">Kubernetes &amp; Platform</a>
+          <a href="solution-architecting.html">Solution Architecture</a>
+          <a href="cloud-engineering-and-infrastructure-as-code.html">Cloud &amp; IaC</a>
+          <a href="observability-and-application-performance.html">Observability</a>
+          <a href="infrastructure-and-application-security.html">Security</a>
+        </div>
+        <div class="cta-card">
+          <p>Ready to discuss your challenges?</p>
+          <a href="https://www.linkedin.com/in/thijs-van-nuland/" class="btn btn-primary" target="_blank" rel="noopener">Plan an intake</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h5>Company details</h5>
+        <p>CTRL-TAB IT Consultancy</p>
+        <p>KVK: 89667832</p>
+        <p>Nistelrode, the Netherlands</p>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="mailto:info@ctrl-tab.nl">info@ctrl-tab.nl</a>
+        <a href="tel:+31629877915">+31 (0)6 29877915</a>
+        <a href="https://www.linkedin.com/in/thijs-van-nuland/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <a href="../index.html">Home</a>
+        <a href="../about/who-am-i.html">Who am I</a>
+        <a href="../services/overview.html">Expertise</a>
+        <a href="../curriculum-vitae.html">Curriculum Vitae</a>
+        <a href="../about/my-approach.html">My Approach</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; <span id="yr"></span> CTRL-TAB IT Consultancy &mdash; All Rights Reserved</div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

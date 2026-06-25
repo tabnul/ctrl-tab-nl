@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curriculum Vitae — Thijs van Nuland</title>
+  <meta name="description" content="Curriculum Vitae of Thijs van Nuland, IT consultant, engineer and architect." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">CTRL-TAB</a>
+      <nav>
+        <a href="index.html"             data-nav>Home</a>
+        <a href="about/who-am-i.html"    data-nav>Who am I</a>
+        <a href="services/overview.html" data-nav>Expertise</a>
+        <a href="curriculum-vitae.html"  data-nav>Curriculum Vitae</a>
+        <a href="about/my-approach.html" data-nav>My Approach</a>
+      </nav>
+      <a href="https://www.linkedin.com/in/thijs-van-nuland/" class="btn btn-primary nav-cta" target="_blank" rel="noopener">Contact me</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav-mobile">
+      <a href="index.html"             data-nav>Home</a>
+      <a href="about/who-am-i.html"    data-nav>Who am I</a>
+      <a href="services/overview.html" data-nav>Expertise</a>
+      <a href="curriculum-vitae.html"  data-nav>Curriculum Vitae</a>
+      <a href="about/my-approach.html" data-nav>My Approach</a>
+      <a href="https://www.linkedin.com/in/thijs-van-nuland/" class="btn btn-primary" target="_blank" rel="noopener">Contact me</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <h1>Curriculum Vitae</h1>
+    </div>
+
+    <div class="cv-wrapper">
+      <!--
+        ╔══════════════════════════════════════════════════════╗
+        ║  UPDATE THIS URL to point at your Hugo CV endpoint  ║
+        ╚══════════════════════════════════════════════════════╝
+      -->
+      <iframe
+        src="https://www.ctrl-tab.nl/cv/en"
+        class="cv-frame"
+        title="Curriculum Vitae"
+        loading="lazy"
+        sandbox="allow-scripts allow-same-origin allow-popups allow-modals"
+      ></iframe>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h5>Company details</h5>
+        <p>CTRL-TAB IT Consultancy</p>
+        <p>KVK: 89667832</p>
+        <p>Nistelrode, the Netherlands</p>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="mailto:info@ctrl-tab.nl">info@ctrl-tab.nl</a>
+        <a href="tel:+31629877915">+31 (0)6 29877915</a>
+        <a href="https://www.linkedin.com/in/thijs-van-nuland/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <a href="index.html">Home</a>
+        <a href="about/who-am-i.html">Who am I</a>
+        <a href="services/overview.html">Expertise</a>
+        <a href="curriculum-vitae.html">Curriculum Vitae</a>
+        <a href="about/my-approach.html">My Approach</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; <span id="yr"></span> CTRL-TAB IT Consultancy &mdash; All Rights Reserved</div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

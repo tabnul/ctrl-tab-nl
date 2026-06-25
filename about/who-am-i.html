@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Who am I — Thijs van Nuland</title>
+  <meta name="description" content="About Thijs van Nuland — IT consultant, engineer and architect with 20+ years of experience in cloud, Kubernetes, and DevOps." />
+  <link rel="icon" href="../favicon.ico" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../index.html" class="logo">CTRL-TAB</a>
+      <nav>
+        <a href="../index.html"             data-nav>Home</a>
+        <a href="../about/who-am-i.html"    data-nav>Who am I</a>
+        <a href="../services/overview.html" data-nav>Expertise</a>
+        <a href="../curriculum-vitae.html"  data-nav>Curriculum Vitae</a>
+        <a href="../about/my-approach.html" data-nav>My Approach</a>
+      </nav>
+      <a href="https://www.linkedin.com/in/thijs-van-nuland/" class="btn btn-primary nav-cta" target="_blank" rel="noopener">Contact me</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <div class="nav-mobile">
+      <a href="../index.html"             data-nav>Home</a>
+      <a href="../about/who-am-i.html"    data-nav>Who am I</a>
+      <a href="../services/overview.html" data-nav>Expertise</a>
+      <a href="../curriculum-vitae.html"  data-nav>Curriculum Vitae</a>
+      <a href="../about/my-approach.html" data-nav>My Approach</a>
+      <a href="https://www.linkedin.com/in/thijs-van-nuland/" class="btn btn-primary" target="_blank" rel="noopener">Contact me</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-hero">
+      <h1>Who am I</h1>
+    </div>
+
+    <div class="section prose">
+      <h3>My Career</h3>
+      <p>I have been working in IT since 2001. I began my career as a computer technician and quickly transitioned to the application layer. Throughout my career, I have worked closely with—and within—development teams, with a focus on both infrastructure and application layers.</p>
+      <p>A significant part of my early career was spent working with well-known online brands in the Netherlands, such as Funda, AutoTrader, and Jumbo Supermarkten. The demands of these platforms—particularly around flexibility and scalability—led me to adopt public cloud technologies early on, including AWS and Azure. At the time, we were implementing cloud and DevOps practices before they became industry standards.</p>
+      <p>I have since migrated numerous platforms to the cloud and designed and built cloud-native solutions, working both as an engineer and as a solution architect.</p>
+      <p>In recent years, I have worked with large enterprises, including organizations in the financial and aerospace sectors. Currently, I am particularly passionate about Kubernetes, as it brings together all aspects of modern infrastructure and software development and requires broad, cross-disciplinary expertise.</p>
+      <p>For more information, please refer to my <a href="../curriculum-vitae.html">CV</a>.</p>
+
+      <h3>Characteristics</h3>
+      <p>I have strong analytical skills and a keen eye for improving technical solutions, teams, and processes. I can easily move between high-level abstraction—such as IT vision, organizational design, and stakeholder management—and low-level technical execution, including Infrastructure as Code and hands-on troubleshooting.</p>
+      <p>I take a proactive approach to my work, ensuring projects receive the attention they require and frequently contributing new, valuable ideas to the team and the backlog. I am broadly oriented, pragmatic, and a collaborative team player who values creativity and continuous improvement.</p>
+
+      <h3>Private Life</h3>
+      <p>I live in Nistelrode with my wife, our two children, and two dogs—a Jack Russell Terrier and an Australian Cattle Dog. I enjoy hiking with my dogs and photographing nature and wildlife, particularly reptiles, amphibians, and birds.</p>
+      <p>During the winter months, I enjoy experimenting in my home lab, where I run a Proxmox hypervisor cluster, multiple Kubernetes clusters, Longhorn distributed storage, Home Assistant, and many other components. Naturally, everything is managed using Infrastructure as Code (Terraform) and GitOps practices with Argo CD.</p>
+      <p>Living in Noord-Brabant, I am also a "Bourgondier" at heart. I enjoy cooking over an open fire (African braai), low-and-slow cooking on a Kamado, and tasting special brews.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <h5>Company details</h5>
+        <p>CTRL-TAB IT Consultancy</p>
+        <p>KVK: 89667832</p>
+        <p>Nistelrode, the Netherlands</p>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="mailto:info@ctrl-tab.nl">info@ctrl-tab.nl</a>
+        <a href="tel:+31629877915">+31 (0)6 29877915</a>
+        <a href="https://www.linkedin.com/in/thijs-van-nuland/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="footer-col">
+        <h5>Navigation</h5>
+        <a href="../index.html">Home</a>
+        <a href="../about/who-am-i.html">Who am I</a>
+        <a href="../services/overview.html">Expertise</a>
+        <a href="../curriculum-vitae.html">Curriculum Vitae</a>
+        <a href="../about/my-approach.html">My Approach</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; <span id="yr"></span> CTRL-TAB IT Consultancy &mdash; All Rights Reserved</div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
