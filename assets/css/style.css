@@ -61,10 +61,19 @@ ul { list-style: none; }
   color: var(--text-head);
   white-space: nowrap;
   display: flex;
-  align-items: center;
+  flex-direction: column;
   text-decoration: none !important;
   flex-shrink: 0;
   letter-spacing: -.01em;
+  line-height: 1.2;
+}
+.logo-sub {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: .65rem;
+  color: var(--text-muted);
+  letter-spacing: .06em;
+  text-transform: uppercase;
 }
 nav {
   display: flex;
